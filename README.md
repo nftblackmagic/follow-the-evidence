@@ -11,7 +11,7 @@ Works in both **Claude Code** and **Codex** from the same files.
 ## Install
 
 ```sh
-git clone <this repo> && cd follow-the-evidence
+git clone https://github.com/nftblackmagic/follow-the-evidence.git && cd follow-the-evidence
 ./install.sh
 ```
 
