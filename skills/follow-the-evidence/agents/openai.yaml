@@ -1,0 +1,13 @@
+interface:
+  display_name: 追问式深度调研
+  short_description: 沿着真实困惑追查原始证据，找出观察视角，完整还原事情如何发生、解释怎样成立
+  default_prompt: 用 $follow-the-evidence 从我的困惑出发，选一个能看清问题的视角，沿着解释缺口继续查，用原始证据还原一段或几段完整的过程。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
